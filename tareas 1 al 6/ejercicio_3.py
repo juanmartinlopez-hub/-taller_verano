@@ -5,3 +5,6 @@ elemento = 4
 indice = lista.index(elemento)
 
 print("A partir del elemento", elemento, ":", lista[indice:])
+
+ # Martu: Rehacer. La soluciÃ³n estÃ¡ bien planteada, pero el cÃ³digo estÃ¡ hardcodeado, es decir,
+# siempre imprime a partir del elemento 4. DeberÃ­as buscar el Ã­ndice del elemento (almacenado en una variable)
