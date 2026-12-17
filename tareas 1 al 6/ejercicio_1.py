@@ -2,3 +2,5 @@
 numero=1234
 
 print (len(str(numero)))
+
+# Martu: Genial!
