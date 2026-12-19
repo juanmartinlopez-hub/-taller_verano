@@ -6,3 +6,5 @@ if len(palabra) >= 6:
     print("longitud valida") #si tiene 6 o más lementos, imprime longitud valida
 else:
     print("longitud invalida")   #sino, imprime longitud invalida
+
+# Martu: Perfecto!

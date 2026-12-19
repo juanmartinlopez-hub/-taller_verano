@@ -16,3 +16,7 @@ if len(cadena) == 9:
         print(False)
 else:
     print(False)
+
+# Martu: Genial!! En la condición 2, te recomiendo que en vez de usar "not" uses != para comparar directamente si los caracteres son diferentes,
+# no hay ninguna diferencia en el resultado, pero es un poco más fácil de entender (no hablo solo de la lectura, si no que también de
+# la escritura)... :)
