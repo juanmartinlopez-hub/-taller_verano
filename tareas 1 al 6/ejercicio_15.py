@@ -10,7 +10,7 @@ mapa = {  (0, 0): "libre",(1, 0): "obstaculo",(2, 0): "libre",(0, 1): "victima",
 posicion = (0, 0) #posicion inicial del robot
 #hay que cambiar el valor de esto para que el robot se mueva
 dx = 1
-dy = 1
+dy = 0
 
 #calculo las coordenadas de destino sumando el desplazamiento
 destino = (posicion[0] + dx, posicion[1] + dy)
@@ -29,3 +29,5 @@ else:
     #si no esta en el mapa, no pertenece a la zona explorada y no se puede ir
     print("Pertenece a la zona explorada: False")
     print("Es posible desplazarse: False")
+
+# Martu: Muy bien!!
