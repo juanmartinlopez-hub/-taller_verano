@@ -9,10 +9,9 @@ if len(lista) > 1:
     lista.append(primero) #lo agrego al final de la lista
 print(lista)
 
-# Martu: Muy bien!! TODO: ?C?mo resolver?as esto usando slicing?
-# Respuesta: usando slicing agarro la lista sin el primer elemento y le concateno el primero al final.
-# Ejemplo con este mismo problema:
-# lista = [1, 2, 3, 4, 5]
-# if len(lista) > 1:
-#     lista = lista[1:] + [lista[0]]   # [2, 3, 4, 5] + [1] = [2, 3, 4, 5, 1]
-# print(lista)  # imprime [2, 3, 4, 5, 1]
+# Martu: Muy bien!! TODO: Como resolverias esto usando slicing?
+#usando slicing agarro la lista sin el primer elemento y le concateno el primero al final
+lista = [1, 2, 3, 4, 5]
+if len(lista) > 1:
+    lista = lista[1:] + [lista[0]]
+print(lista)
