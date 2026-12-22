@@ -11,5 +11,8 @@ print(lista)
 
 # Martu: Muy bien!! TODO: ?C?mo resolver?as esto usando slicing?
 # Respuesta: usando slicing agarro la lista sin el primer elemento y le concateno el primero al final.
+# Ejemplo:
+# lista = [1, 2, 3, 4, 5]
 # if len(lista) > 1:
-#     lista = lista[1:] + [lista[0]]
+#     lista = lista[1:] + [lista[0]]  # lista[1:] da [2,3,4,5] y [lista[0]] da [1]
+# print(lista)  # imprime [2, 3, 4, 5, 1]

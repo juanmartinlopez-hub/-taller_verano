@@ -13,4 +13,8 @@ print("Cantidad de ceros al final:", ceros)
 
 # Martu: Genial!!! TODO: ?Existe una soluci?n m?s corta usando m?todos de strings?
 # Respuesta: si, con rstrip("0") que saca los ceros del final y comparo los largos.
-# ceros = len(texto) - len(texto.rstrip("0"))
+# Ejemplo:
+# numero = 20200
+# texto = str(numero)
+# ceros = len(texto) - len(texto.rstrip("0"))  # len("20200") - len("202") = 5 - 3 = 2
+# print("Cantidad de ceros al final:", ceros)  # imprime 2
