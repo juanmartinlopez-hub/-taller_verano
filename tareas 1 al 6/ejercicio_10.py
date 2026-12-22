@@ -1,9 +1,9 @@
-#Dado un número entero, imprimir la cantidad de ceros que hay al final del número.
+#Dado un n?mero entero, imprimir la cantidad de ceros que hay al final del n?mero.
 
 numero=  20200
 texto=str(numero) #lo paso a texto
 ceros = 0 #marco cuantos 0 voy contando
-i = len(texto) - 1  # arranco desde el último caracter
+i = len(texto) - 1  # arranco desde el ?ltimo caracter
 
 while i >= 0 and texto[i] == "0": #mientras i sea >= 0 y el caracter siga en 0
     ceros = ceros + 1 #el contador suma 1
@@ -11,4 +11,6 @@ while i >= 0 and texto[i] == "0": #mientras i sea >= 0 y el caracter siga en 0
 
 print("Cantidad de ceros al final:", ceros)
 
-# Martu: Genial!!! TODO: ¿Existe una solución más corta usando métodos de strings?
+# Martu: Genial!!! TODO: ?Existe una soluci?n m?s corta usando m?todos de strings?
+# Respuesta: si, con rstrip("0") que saca los ceros del final y comparo los largos.
+# ceros = len(texto) - len(texto.rstrip("0"))

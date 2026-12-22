@@ -1,4 +1,4 @@
-#Dada una lista, el primer elemento debe pasar al final. Si la lista está vacía o tiene un único elemento, debe quedar igual
+#Dada una lista, el primer elemento debe pasar al final. Si la lista est? vac?a o tiene un ?nico elemento, debe quedar igual
 
 # TODO (Martu): Por favor, crear una carpeta dedicada a los ejercicios 7-15 :)
 
@@ -9,4 +9,7 @@ if len(lista) > 1:
     lista.append(primero) #lo agrego al final de la lista
 print(lista)
 
-# Martu: Muy bien!! TODO: ¿Cómo resolverías esto usando slicing?
+# Martu: Muy bien!! TODO: ?C?mo resolver?as esto usando slicing?
+# Respuesta: usando slicing agarro la lista sin el primer elemento y le concateno el primero al final.
+# if len(lista) > 1:
+#     lista = lista[1:] + [lista[0]]
