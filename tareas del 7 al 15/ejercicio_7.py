@@ -14,5 +14,5 @@ print(lista)
 # Ejemplo:
 # lista = [1, 2, 3, 4, 5]
 # if len(lista) > 1:
-#     lista = lista[1:] + [lista[0]]  # lista[1:] da [2,3,4,5] y [lista[0]] da [1]
-# print(lista)  # imprime [2, 3, 4, 5, 1]
+#     lista = lista[1:] + [lista[0]]   # [2, 3, 4, 5] + [1] = [2, 3, 4, 5, 1]
+# print(lista)  # [2, 3, 4, 5, 1]
