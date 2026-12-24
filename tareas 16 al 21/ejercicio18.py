@@ -24,3 +24,5 @@ while (not intento == nume): #mientras intento no sea igual a numero, entonces
     intentos += 1 #se suma más un intento y se repite hasta acertar
 print("usted acerto el numero, felicidades!!!")
 print ("usted hizo",intentos,"intentos")
+
+# Martu: Excelente!!

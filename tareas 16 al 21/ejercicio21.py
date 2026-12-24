@@ -30,3 +30,7 @@ for i in range  (20):
         print("gira a la izquierda")
  elif frontal < 20 and izquierdo < 20 and derecho > 20:
         print("gira a la derecha")
+
+# Martu: Genial!! Como TODO, podrías simplificar las condiciones. Por ejemplo, podrías primero preguntar si hay obstáculo 
+# adelante y luego evaluar los lados, en lugar de repetir tantas veces la condición frontal < 20. Además, fijate que la
+# indentación para anidar el código a los bucles y a las condiciones es de 4 espacios :)

@@ -19,3 +19,5 @@ while (num!=1): #mientras num no sea igual a 1 entonces
     operaciones+=1
 
 print ("la cantidad de operaciones realizadas son",operaciones)
+
+# Martu: Muy bien! Eso sí, no definas el número entero usando paréntesis, con solo num = 20 alcanza.

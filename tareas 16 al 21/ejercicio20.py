@@ -19,3 +19,8 @@ if long1 > 0 and long2 > 0 and long3 > 0 and long1 < long2 + long3 and long2 < l
         print ("es un escaleno")
 else: #si alguna longitud no es menor a la suma de las otras 2 y mayor a 0 entonces
     print ("no es un triangulo valido")
+
+
+# Martu: Bien!! Para simplificar un poco el código podrías intentar dividir la condición del triángulo válido en 
+# más de un solo if (el uso de los paréntesis en las condiciones también es importante). También, podrías usar 
+# conjuntos para determinar si todos los lados son iguales o si hay duplicados :)
