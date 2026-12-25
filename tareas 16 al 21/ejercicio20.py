@@ -32,3 +32,5 @@ else:
 # Martu: Bien!! Para simplificar un poco el código podrías intentar dividir la condición del triángulo válido en 
 # más de un solo if (el uso de los paréntesis en las condiciones también es importante). También, podrías usar 
 # conjuntos para determinar si todos los lados son iguales o si hay duplicados :)
+
+# Martu: Excelente!!

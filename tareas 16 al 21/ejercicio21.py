@@ -37,3 +37,6 @@ for i in range(20):
 # Martu: Genial!! Como TODO, podrías simplificar las condiciones. Por ejemplo, podrías primero preguntar si hay obstáculo 
 # adelante y luego evaluar los lados, en lugar de repetir tantas veces la condición frontal < 20. Además, fijate que la
 # indentación para anidar el código a los bucles y a las condiciones es de 4 espacios :)
+
+# Martu: Muy bien!!! Eso sí, acordate de la indentación. Fijate que el mismo VSC te marca con una línea blanca el lugar donde 
+# debería ir el código de cada bloque.
