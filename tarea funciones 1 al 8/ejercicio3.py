@@ -8,5 +8,7 @@ def mas_cercano(numeros, numero):
             cercano = n
     return cercano#devuelvo el más cercano
 conjunto = {4, 6, 12, 15, 22}
-numero = 9
+numero = 100
 print(mas_cercano(conjunto, numero))
+
+# Martu: Excelente!!

@@ -11,3 +11,5 @@ def segunda_aparicion(c1, c2): #declara la funcion de la cadena que busca y la q
 
 print(segunda_aparicion("Esto es una estatua", "st"))
 print(segunda_aparicion("Esto es una estatua", "una"))
+
+# Martu: Genial!

@@ -8,4 +8,6 @@ def contar_puntos(cadena):
         else: #si no es un punto, entonces
             break #salimos del for
     return contador #devolvemos el contador
-print(contar_puntos(".....casa")) #imprimimos la cantidad de puntos que tiene la cadena
+print(contar_puntos(".....casa.")) #imprimimos la cantidad de puntos que tiene la cadena
+
+# Martu: Excelente!!!

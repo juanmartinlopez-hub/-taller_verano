@@ -11,4 +11,6 @@ productos = [ #aca se cambian los valores de la lista para ir probando
     {"prod": "leche", "pre": 90},
     {"prod": "carne", "pre": 300}
 ]
-print(productos_caros(2, productos))
+print(productos_caros(3, productos))
+
+# Martu: Perfecto!

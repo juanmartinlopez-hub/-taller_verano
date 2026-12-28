@@ -6,3 +6,5 @@ def invertir_cadena(cadena):
        for palabra in palabras] #pasamos cada palabra a la lista de palabras invertidas
     return " ".join(palabras_invertidas) #unimos las palabras invertidas en una cadena
 print(invertir_cadena("esto es un ejemplo"))
+
+# Martu: Muy bien!!
