@@ -27,4 +27,5 @@ perrito.feliz_cumple()
 print ("edad del perrito",(perrito.edad)) #imprimimos de nuevo la edad
 print ("hambre del perrito",(perrito.hambre)) #imprimo de nuevo el hambre del perrito
 
-# Martu: Bien!! Revisar el valor de la edad y la indentación del código!
+# Martu: Bien!! Revisar el valor de la edad y la indentación del código! Lo que sí tenés que rehacer es la asignación 
+# del valor hambre, que es un valor por defecto que debería arrancar en 3.
