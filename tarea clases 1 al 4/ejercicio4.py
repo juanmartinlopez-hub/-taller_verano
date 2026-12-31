@@ -21,11 +21,11 @@ class RobotLucha: #creamos la clase
             self.vivo= False #el robot que recibe el metodo pasa a estar muerto
             return False #devuelve false
 r1=RobotLucha(8)
-r2=RobotLucha(8)
+r2=RobotLucha(10)
 print(r1.fuerza) #8
 print(r2.fuerza) #6
 print(r1.luchar(r2)) #True
 print(r1.fuerza) #2
 print(r2.vivo) #False
 
-# Martu: Perfecto!
+# Martu: Perfecto! Lo único que te faltaría agregar, es la disminución de la fuerza del robot que pierde en el método luchar.
