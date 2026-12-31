@@ -11,3 +11,5 @@ circulo = Circulo(5) #le asignamos el radio al circulo
 #imprimimos el area y el perimetro del circulo
 print (circulo.calcular_area())
 print (circulo.calcular_perimetro())
+
+# Martu: Muy bien!! Te recomiendo que uses la librería math para obtener el valor de pi en lugar de escribirlo manualmente!

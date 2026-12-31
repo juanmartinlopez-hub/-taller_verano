@@ -20,3 +20,6 @@ print (perrito.edad)
 perrito.feliz_cumple() #llamamos al metodo
 #cuando lo llamamos el perrito cumple un año
 print (perrito.edad) #imprimimos de nuevo la edad
+
+# Martu: Rehacer. Tenés que agregar un método de instancia que imprima todos los atributos del perro... Además, la edad debería
+# tener un valor por defecto de 0 :)

@@ -21,8 +21,10 @@ print (perrito.raza)
 print ("edad del perrito",(perrito.edad))
 print ("hambre del perrito",(perrito.hambre))
  #llamamos al metodo
-perrito.alimentar(3)
+perrito.alimentar(25)
 perrito.feliz_cumple()
 #cuando lo llamamos el perrito cumple un año y lo alimentamos
 print ("edad del perrito",(perrito.edad)) #imprimimos de nuevo la edad
 print ("hambre del perrito",(perrito.hambre)) #imprimo de nuevo el hambre del perrito
+
+# Martu: Bien!! Revisar el valor de la edad y la indentación del código!
